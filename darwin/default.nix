@@ -29,6 +29,7 @@
     shells = [ pkgs.zsh ];
     systemPackages = with pkgs; [
       # Essential system utilities
+      autoraise
       curl
       just
       m-cli
@@ -62,6 +63,7 @@
     casks = [
       "1password"
       "docker-desktop"
+      "granola"
       "obs"
       "sublime-text"
       "sublime-merge"
