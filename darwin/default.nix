@@ -72,6 +72,7 @@
       "syft"
       "grype"
       "grant"
+      "lynx"
     ];
     onActivation = {
       autoUpdate = true;
