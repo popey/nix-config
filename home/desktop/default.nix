@@ -7,6 +7,7 @@
     # Applications to install
     packages = with pkgs; [
       audacity # Audio editor
+      code-cursor # AI code editor based on vscode
       discord # Chat
       signal-desktop-bin
       slack # Team communication
