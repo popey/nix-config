@@ -67,12 +67,14 @@
       "obs"
       "sublime-text"
       "sublime-merge"
+      "loom"
     ];
     brews = [
       "syft"
       "grype"
       "grant"
       "lynx"
+      "imagemagick"
     ];
     onActivation = {
       autoUpdate = true;
