@@ -86,6 +86,7 @@ in
       sd # Modern Unix `sed`
       speedtest-go # Terminal speedtest.net
       timer # Terminal timer
+      toilet # Like figlet, but better
       unzip # Terminal ZIP extractor
       upterm # Terminal sharing
       vhs # Terminal GIF recorder
