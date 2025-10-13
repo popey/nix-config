@@ -9,6 +9,7 @@
       audacity # Audio editor
       code-cursor # AI code editor based on vscode
       discord # Chat
+      ffmpeg-full.bin
       signal-desktop-bin
       slack # Team communication
       spotify # Music streaming
