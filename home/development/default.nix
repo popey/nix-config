@@ -10,7 +10,7 @@
       uv # Python package manager
       cargo # Rust package manager
       shellcheck # for script checking
-      picotool # needed by pico-sdk
+      #picotool # needed by pico-sdk
       pkg-config # needed by pico-sdk
       # needed for pico-sdk (required for yarg-lang)
       gcc-arm-embedded.out
