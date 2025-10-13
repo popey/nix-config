@@ -49,6 +49,7 @@ in
   ];
   home = {
     packages = with pkgs; [
+      bats # Bash testing framework
       bc # Terminal calculator
       bandwhich # Modern Unix `iftop`
       bmon # Modern Unix `iftop`
