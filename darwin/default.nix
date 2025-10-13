@@ -64,10 +64,12 @@
       "1password"
       "docker-desktop"
       "granola"
+      "loom"
+      "linear-linear"
+      "notion"
       "obs"
       "sublime-text"
       "sublime-merge"
-      "loom"
     ];
     brews = [
       "syft"
