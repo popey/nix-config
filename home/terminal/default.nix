@@ -8,7 +8,8 @@ let
     banner-color = "${pkgs.figlet}/bin/figlet $argv | ${pkgs.dotacat}/bin/dotacat";
     egrep = "${pkgs.gnugrep}/bin/egrep --color=auto";
     fgrep = "${pkgs.gnugrep}/bin/fgrep --color=auto";
-    glow = "${pkgs.frogmouth}/bin/frogmouth";
+    #glow = "${pkgs.frogmouth}/bin/frogmouth";
+    fm = "${pkgs.frogmouth}/bin/frogmouth";
     grep = "${pkgs.gnugrep}/bin/grep --color=auto";
     hr = ''${pkgs.hr}/bin/hr "─━"'';
     lolcat = "${pkgs.dotacat}/bin/dotacat";
@@ -67,6 +68,7 @@ in
       frogmouth # Terminal markdown viewer
       fselect # Modern Unix find with SQL-like syntax
       gdu
+      glow
       gping # Modern Unix `ping`
       hexyl # Modern Unix `hexedit`
       hr # Terminal horizontal rule
