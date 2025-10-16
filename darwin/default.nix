@@ -62,9 +62,11 @@
     ];
     casks = [
       "1password"
+      "conductor"
       "docker-desktop"
       "granola"
       "loom"
+      "love"
       "linear-linear"
       "notion"
       "obs"
