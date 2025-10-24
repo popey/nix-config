@@ -27,7 +27,7 @@ in
     ./bat.nix # Modern Unix `cat`
     ./bottom.nix # Modern Unix `top`
     ./btop.nix # Modern Unix `htop`
-    ./cava.nix # Terminal audio visualizer
+    #./cava.nix # Terminal audio visualizer
     ./dircolors.nix # Terminal colors
     ./direnv.nix # Modern Unix `env`
     ./eza.nix # Modern Unix `ls`
@@ -49,8 +49,9 @@ in
     ./zoxide.nix # Modern Unix `cd`
   ];
   home = {
+    sessionPath = [ "$HOME/bin" ];
     packages = with pkgs; [
-      bats # Bash testing framework
+      #bats # Bash testing framework
       bc # Terminal calculator
       bandwhich # Modern Unix `iftop`
       bmon # Modern Unix `iftop`
