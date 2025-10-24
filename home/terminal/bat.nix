@@ -6,7 +6,7 @@
 }:
 let
   shellAliases = {
-    brg = "${pkgs.bat-extras.batgrep}/bin/batgrep";
+    #brg = "${pkgs.bat-extras.batgrep}/bin/batgrep";
     cat = "${pkgs.bat}/bin/bat --paging=never";
     less = "${pkgs.bat}/bin/bat";
     more = "${pkgs.bat}/bin/bat";
@@ -27,7 +27,7 @@ in
     bat = {
       enable = true;
       extraPackages = with pkgs.bat-extras; [
-        batgrep
+        #batgrep
         batwatch
         prettybat
       ];
