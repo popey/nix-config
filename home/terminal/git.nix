@@ -11,7 +11,7 @@ in
 {
   catppuccin = {
     delta.enable = config.programs.git.delta.enable;
-    gitui.enable = config.programs.gitui.enable;
+    #gitui.enable = config.programs.gitui.enable;
   };
 
   home = {
@@ -76,7 +76,7 @@ in
       ];
     };
     gitui = {
-      enable = true;
+      enable = false;
     };
     zsh = {
       inherit shellAliases;
