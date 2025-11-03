@@ -62,7 +62,7 @@
     ];
     casks = [
       "1password"
-      "conductor"
+      #"conductor" # fails to install 2025-10-20
       "docker-desktop"
       "granola"
       "loom"
@@ -72,6 +72,7 @@
       "obs"
       "sublime-text"
       "sublime-merge"
+      "telegram"
     ];
     brews = [
       "syft"
@@ -79,6 +80,7 @@
       "grant"
       "lynx"
       "imagemagick"
+      "nvm"
     ];
     onActivation = {
       autoUpdate = true;

@@ -7,8 +7,12 @@
   programs = {
     # Git configuration
     git = lib.mkIf config.programs.git.enable {
-      userEmail = "alan@popey.com";
-      userName = "Alan Pope";
+      settings = {
+        user = {
+          email = "alan@popey.com";
+          name = "Alan Pope";
+        };
+      };
     };
   };
 }

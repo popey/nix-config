@@ -51,6 +51,12 @@
     ];
     config = {
       allowUnfree = true;
+      # Workaround for SBCL test failures on Darwin
+      # See: https://github.com/NixOS/nixpkgs/issues
+      permittedInsecurePackages = [];
+      packageOverrides = pkgs: {
+        sbcl = pkgs.sbcl.override { };
+      };
     };
   };
 

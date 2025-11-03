@@ -15,7 +15,7 @@
       spotify # Music streaming
       stats # System monitor in the menu bar
       syncthing-macos # Syncthing
-      telegram-desktop # Messaging
+      # telegram-desktop # Moved to Homebrew (Qt6 Wayland dependency issue)
       utm # Virtual machines
       whatsapp-for-mac # WhatsApp
       zoom-us # Video conferencing

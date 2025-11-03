@@ -10,7 +10,7 @@ let
 in
 {
   catppuccin = {
-    delta.enable = config.programs.git.delta.enable;
+    delta.enable = config.programs.delta.enable;
     #gitui.enable = config.programs.gitui.enable;
   };
 
@@ -29,28 +29,29 @@ in
     fish = {
       inherit shellAliases;
     };
+    delta = {
+      enable = true;
+      enableGitIntegration = true;
+      options = {
+        hyperlinks = true;
+        line-numbers = true;
+        side-by-side = true;
+      };
+    };
     git = {
       enable = true;
-      aliases = {
-        ci = "commit";
-        cl = "clone";
-        co = "checkout";
-        puff = "pull --ff-only";
-        purr = "pull --rebase";
-        fucked = "reset --hard";
-        graph = "log --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit";
-      };
-      delta = {
-        enable = true;
-        options = {
-          hyperlinks = true;
-          line-numbers = true;
-          side-by-side = true;
-        };
-      };
-      extraConfig = {
+      settings = {
         advice = {
           statusHints = false;
+        };
+        alias = {
+          ci = "commit";
+          cl = "clone";
+          co = "checkout";
+          puff = "pull --ff-only";
+          purr = "pull --rebase";
+          fucked = "reset --hard";
+          graph = "log --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit";
         };
         diff = {
           colorMoved = "default";

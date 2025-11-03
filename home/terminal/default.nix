@@ -55,14 +55,14 @@ in
       bc # Terminal calculator
       bandwhich # Modern Unix `iftop`
       bmon # Modern Unix `iftop`
-      byobu # Tmux frontend
+      #byobu # Tmux frontend
       croc # Terminal file transfer
       cyme # Modern Unix `lsusb`
       dogdns # Modern Unix `dig`
       dotacat # Modern Unix lolcat
       dua # Modern Unix `du`
       duf # Modern Unix `df`
-      du-dust # Modern Unix `du`
+      dust # Modern Unix `du`
       entr # Modern Unix `watch`
       figlet # Terminal ASCII banners
       file # Terminal file info
